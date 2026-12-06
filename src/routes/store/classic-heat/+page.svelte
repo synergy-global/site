@@ -54,7 +54,8 @@
 							target="_blank"
 							rel="noopener noreferrer"
 						>
-							Get it on MuseHub
+							<span>Buy on</span>
+							<img src="{base}/musehub_wordmark_transparentbg.svg" alt="MuseHub" class="musehub-logo" />
 						</a>
 					</div>
 				</div>
@@ -152,7 +153,8 @@
 						target="_blank"
 						rel="noopener noreferrer"
 					>
-						Get it on MuseHub
+						<span>Buy on</span>
+						<img src="{base}/musehub_wordmark_transparentbg.svg" alt="MuseHub" class="musehub-logo" />
 					</a>
 				</div>
 			</div>
@@ -320,6 +322,11 @@
 		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 		background: #111111;
 		border-color: rgba(255, 255, 255, 0.2);
+	}
+
+	.musehub-logo {
+		height: 26px;
+		width: auto;
 	}
 
 	/* Product Description */
