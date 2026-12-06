@@ -229,7 +229,7 @@
 
 	/* Breadcrumb Navigation */
 	.breadcrumb-nav {
-		padding: 2rem 0;
+		padding: 0.75rem 0;
 	}
 
 	.breadcrumb {
@@ -252,7 +252,7 @@
 
 	/* Product Hero */
 	.product-hero {
-		padding: 2rem 0 4rem;
+		padding: 1rem 0 4rem;
 	}
 
 	.product-grid {
