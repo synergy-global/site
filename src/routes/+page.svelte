@@ -82,6 +82,27 @@
 
 					</div>
 				</div>
+
+				<!-- Classic Heat - Tape Saturation -->
+				<div class="plugin-card featured">
+					<div class="plugin-image">
+						<img src="/classic-heat.png" alt="Classic Heat plugin interface with two VU meters, Drive, Output and Mix knobs, and 7.5, 15 and 30 IPS tape speed buttons on a yellow and black background" class="vst-image" />
+					</div>
+					<div class="plugin-info">
+						<h3>Classic Heat</h3>
+						<p class="plugin-category">Analog Tape Saturation</p>
+						<p class="plugin-description">Classic Heat is a precision-engineered analog tape saturation and console preamp plugin designed for mixing, mastering, and sound design.</p>
+					<div class="plugin-features">
+						<span class="feature-tag vintage">7.5 / 15 / 30 IPS</span>
+						<span class="feature-tag vintage">Drive</span>
+						<span class="feature-tag vintage">Mix</span>
+					</div>
+					<div class="plugin-actions">
+						<a href="/store/classic-heat" class="btn-plugin-primary">View Details</a>
+					</div>
+
+					</div>
+				</div>
 		</div>
 	</section>
 
@@ -103,6 +124,7 @@
 			<h4>Products</h4>
 			<ul class="footer-links">
 				<li><a href="https://www.musehub.com/plugin/millennium-v2?utm_source=synergy-dsp&utm_medium=synergy-dsp-web&utm_campaign=millennium-v2" target="_blank">Millennium V2</a></li>
+				<li><a href="/store/classic-heat">Classic Heat</a></li>
 			</ul>
 		</div>
 	</div>

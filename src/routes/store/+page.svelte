@@ -6,6 +6,21 @@
 	// Product data
 	const products = [
 		{
+			id: 'classic-heat',
+			name: 'Classic Heat',
+			description: 'Classic Heat is a precision-engineered analog tape saturation and console preamp plugin designed for mixing, mastering, and sound design.',
+			image: '/classic-heat.png',
+			features: [
+				'Physics-Based Tape Saturation',
+				'Three Calibrated Tape Speeds',
+				'Frequency-Selective Tape Squelch',
+				'Automatic Gain Calibration',
+				'Click-Free Oversampling',
+				'Phase-Coherent Parallel Processing'
+			],
+			musehubLink: 'https://www.musehub.com/en-gb/plugin/classic-heat'
+		},
+		{
 			id: 'anaverb-v2',
 			name: 'ANAVERB V2',
 			description: 'Reverb with AI-driven, context-aware depth that locks sounds in place fast.',
@@ -77,7 +92,9 @@
 									{/each}
 								</ul>
 							</div>
+					{#if product.price}
 					<div class="product-price">{product.price}</div>
+					{/if}
 					<div class="product-actions">
 						<a href={`/store/${product.id}`} class="btn-details">Details</a>
 						<a href={product.musehubLink} class="btn-musehub" target="_blank" rel="noopener noreferrer">

@@ -217,6 +217,21 @@
 						>
 					</div>
 				</div>
+				<div class="related-card">
+					<div class="related-image">
+						<img src="/classic-heat.png" alt="Classic Heat" />
+					</div>
+					<div class="related-content">
+						<h3>Classic Heat</h3>
+						<p>
+							Precision-engineered analog tape saturation and
+							console preamp.
+						</p>
+						<a href="/store/classic-heat" class="btn-view"
+							>View Details</a
+						>
+					</div>
+				</div>
 			</div>
 		</div>
 	</section>
