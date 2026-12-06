@@ -160,12 +160,12 @@
 			<div class="specs-grid">
 				<div class="spec-item">
 					<h3>Formats</h3>
-					<p>VST3, AU (macOS only)</p>
+					<p>VST3, AU</p>
 				</div>
 				<div class="spec-item">
 					<h3>System Requirements</h3>
 					<p>
-						macOS 10.14 or higher, 64-bit processor, 8GB RAM minimum
+						64-bit processor, 8GB RAM minimum
 						(16GB recommended)
 					</p>
 				</div>

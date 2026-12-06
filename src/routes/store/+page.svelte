@@ -157,7 +157,7 @@
 				</div>
 				<div class="faq-item">
 					<h3>What are the system requirements?</h3>
-					<p>macOS 10.14+, 64-bit processor, 8GB RAM minimum (16GB recommended).</p>
+					<p>64-bit processor, 8GB RAM minimum (16GB recommended).</p>
 				</div>
 			</div>
 		</div>
