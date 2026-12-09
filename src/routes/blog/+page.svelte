@@ -4,6 +4,17 @@
 	// Blog posts data - in a real app, this would come from a CMS or API
 	const blogPosts = [
 		{
+			id: 3,
+			title: "Synergy DSP 2026 Wrapped: From Grassroots Freeware to an AI-Assisted Analog Ecosystem",
+			excerpt: "As 2026 comes to a close, we’re taking a moment to look back at a transformative year for Synergy DSP.",
+			date: "2026-12-09",
+			author: "Leon Starr",
+			category: "Update",
+			readTime: "3 min read",
+			image: "/classic-heat.png",
+			slug: "synergy-dsp-2026-wrapped"
+		},
+		{
 			id: 2,
 			title: "State of Synergy 2026",
 			excerpt: "Synergy DSP is evolving from isolated plugins into a connected, AI-native audio platform built within the Muse Group ecosystem via Muse Hub.",
