@@ -119,7 +119,7 @@
 					None of this happens without the producers, engineers, and early supporters who put our plugins on their tracks every day. Your feedback shapes every line of code we write.
 				</p>
 				<p class="body-text">
-					As we head into 2027, we’re doubling down on smart, efficient, musical tools built for the way modern producers actually work. Explore the full lineup today on MuseHub (<a href="https://www.musehub.com/developer/synergy-dsp?googsrc=ai-uk" target="_blank" rel="noopener noreferrer">https://www.musehub.com/developer/synergy-dsp?googsrc=ai-uk</a>) and here’s to making your best-sounding music yet in the new year.
+					As we head into 2027, we’re doubling down on smart, efficient, musical tools built for the way modern producers actually work. Explore the full lineup today on MuseHub <a href="https://www.musehub.com/developer/synergy-dsp" target="_blank" rel="noopener noreferrer">https://www.musehub.com/developer/synergy-dsp</a> and here’s to making your best-sounding music yet in the new year.
 				</p>
 			</div>
 		</div>
